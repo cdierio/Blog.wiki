@@ -4,5 +4,5 @@
 
 ## Artikel 
 * [Getting Start Express & Node](https://github.com/cdierio/Blog/wiki/Node-JS---Getting-Start-Express-&-Node)
-* Dynamische Resourcen mit Express
+* [Dynamische Resourcen mit Express](https://github.com/cdierio/Blog/wiki/Dynamische-Resourcen-mit-Express)
 * Statische Html Elemente Ausliefern
