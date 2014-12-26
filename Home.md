@@ -1,8 +1,8 @@
-# Willkommen zu meinem Blog !
+# Willkommen auf meinem Blog !
 
-Neues Konzept ! Ich bloge alles aus Faulheit einfach hier Direkt beim Code in Git
+Neues Konzept ! Ich blogge aus Faulheit alles hier direkt im Code in Github.
 
-Also Viel Spaß mit den Beispielen und beim Coden !  
+Also viel Spaß mit den Beispielen und beim coden !  
 
 ## Artikel
 
